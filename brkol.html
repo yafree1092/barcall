@@ -1,0 +1,25 @@
+<!DOCTYPE HTML>
+<html>
+<body>
+<br>
+<br><br>
+<button id="myButton" class="float-left submit-button" style="width: 700px; " >WTR</button><br><br>
+<button id="myButton2" class="float-left submit-button" style="width: 700px; ">BL</button><br><br>
+
+<script type="text/javascript">
+	custnum="10000003"
+	tblnum = "23"
+    document.getElementById("myButton").onclick = function () {
+	    str = "https://bcyaya.000webhostapp.com/myfile.php/" + document.location.search+"&calltype='WTR'&done=0";
+		location.href = str;
+    };
+    document.getElementById("myButton2").onclick = function () {
+	    str = "https://bcyaya.000webhostapp.com/myfile.php/" + document.location.search+"&calltype='BIL'&done=1";
+		location.href = str;
+    };
+</script>
+</body>
+</html>
+<!-- https://bcyaya.000webhostapp.com/myfile.php/?customerId=575&tblnum=23&calltype=0&done=1 -->
+<!-- http://localhost:8081/barcall/public/myPHP.php/?cust=10000003&tb=2 -->
+<!-- http://localhost:8081/barcall/public/myfile.php/?cust=10000003&tb=2 -->

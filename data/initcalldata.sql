@@ -1,0 +1,11 @@
+-- CREATE DATABASE test;
+
+  use test;
+
+  CREATE TABLE calldata (
+    callid INT(11) UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    customerId INT(11) UNSIGNED NOT NULL,
+    tblnum INT(11) UNSIGNED NOT NULL,
+    calltype INT(3),
+    ts TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+  );
